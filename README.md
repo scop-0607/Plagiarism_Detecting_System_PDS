@@ -61,5 +61,3 @@ The frontend will run at `http://localhost:5173`.
 The system calculates similarity using the following formula:
 $Similarity = \frac{2 \times LCS(words1, words2)}{Length(words1) + Length(words2)} \times 100$
 
-## 🛡️ License
-This project is licensed under the MIT License.
